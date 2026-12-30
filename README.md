@@ -10,15 +10,15 @@ The name is derived from "rachis", which is the botanical term for the hard core
 
 ## Documentation
 
-As stated above, the primary goal of this project is as a learning experience. While a build script is included, following along with the documented build tutorial is the intended way of learning about this system (and for just learning more about operating systems and Linux in general).
+As stated above, the primary goal of this project is as a learning experience. While a build script is included, following along with the Pages docs is the intended way of learning and following this project.
 
-As such, here are the documented chapters (these will change as the project evolves, and will be tagged as necessary):
+The landing page for the documentation starts here:
 
-* [PART 1: Setting Up the Base System Environment](docs/ch-001.md)
+* [RakisShell: Introduction](index.md)
 
 ## Dependencies
 
-While the dependencies is discussed in the above referenced documentation, the main dependencies are:
+While the dependencies is discussed in the above referenced documentation, and the build script will check for the installation of dependencies, they are listed below:
 
-* Linux kernel (and kernl build dependencies)
-* QEMUs
+* Linux kernel (and kernel build dependencies)
+* QEMU
