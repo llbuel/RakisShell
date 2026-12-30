@@ -14,7 +14,7 @@ As stated above, the primary goal of this project is as a learning experience. W
 
 The landing page for the documentation starts here:
 
-* [RakisShell: Introduction](llbuel.github.io/RakisShell)
+* [RakisShell: Introduction](https://llbuel.github.io/RakisShell/)
 
 ## Dependencies
 
