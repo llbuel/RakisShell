@@ -94,4 +94,4 @@ So with that all out of the way, below is an outline of the coming topics, and a
 
 ---
 
-***[Chapter 1 >>>>](chapters/ch-001.md)***
+***[Chapter 1 >>>>](chapters/ch-001)***
